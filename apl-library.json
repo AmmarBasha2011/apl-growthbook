@@ -1,0 +1,20 @@
+{
+  "name": "growthbook",
+  "package": "growthbook",
+  "version": "1.0.0",
+  "title": "مكتبة growthbook — مكتبة growthbook للغة APL للغة APL",
+  "description": "مكتبة growthbook للغة APL. كلمات عربية للغة APL تلف حزمة growthbook.",
+  "entry": "growthbook_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "growthbook"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "growthbook"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-growthbook"
+}
